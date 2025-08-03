@@ -68,6 +68,4 @@ The analysis reveals important patterns in:
 
 ---
 
-**Technologies**: SQL, Database Analysis, Business Intelligence
-
-**Skills**: Data Analysis, Query Optimization, Business Problem Solving
+**Technologies**: SQL, Database Analysis
